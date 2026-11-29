@@ -1,0 +1,16 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.13.4"
+manifest_format = "2.1"
+project_hash = "e3f65d6b0f9e7a0d1ebb7eb944dba61d88846c66"
+
+[[deps.AdventOfCode2026]]
+deps = ["Utils"]
+path = "."
+uuid = "00ca3d46-1ac7-4ba6-9ac4-aea0ff6d5ca4"
+version = "0.1.0"
+
+[[deps.Utils]]
+path = "src/advent_of_code_2026/Utils"
+uuid = "5a498afa-9db5-4669-9dba-79ab0ad7edfc"
+version = "0.1.0"

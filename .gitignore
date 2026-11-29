@@ -1,0 +1,5 @@
+session.txt
+
+# Exclude puzzle text and inputs
+src/advent_of_code_2026/day*/README.md
+src/advent_of_code_2026/day*/input.txt
